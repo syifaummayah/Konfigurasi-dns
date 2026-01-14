@@ -1,0 +1,5 @@
+Router> enable
+Router# configure terminal
+Router(config)# ip domain-lookup
+Router(config)# ip name-server 8.8.8.8
+Router(config)# ip name-server 8.8.4.4
